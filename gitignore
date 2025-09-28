@@ -1,0 +1,9 @@
+*.asv
+*.fig
+*.mex*
+.DS*.asv
+*.fig
+*.mex*
+.DS_Store
+Thumbs.db
+*.tmp
